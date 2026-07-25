@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tasleem Khan | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+background:#0f172a;
+}
+
+.navbar-brand{
+font-size:30px;
+font-weight:bold;
+color:#38bdf8!important;
+}
+
+.nav-link{
+color:white!important;
+margin-left:20px;
+font-weight:500;
+}
+
+.nav-link:hover{
+color:#38bdf8!important;
+}
+
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+}
+
+.hero h1{
+font-size:65px;
+font-weight:bold;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+font-size:18px;
+margin:25px 0;
+color:#cbd5e1;
+}
+
+.btn-custom{
+padding:13px 35px;
+background:#38bdf8;
+color:white;
+border:none;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn-custom:hover{
+background:#0ea5e9;
+color:white;
+}
+
+.social a{
+width:45px;
+height:45px;
+display:inline-flex;
+justify-content:center;
+align-items:center;
+background:#1e293b;
+color:white;
+border-radius:50%;
+margin-right:10px;
+font-size:20px;
+text-decoration:none;
+transition:.3s;
+}
+
+.social a:hover{
+background:#38bdf8;
+transform:translateY(-5px);
+}
+
+.hero-img img{
+width:420px;
+border-radius:50%;
+border:8px solid #38bdf8;
+box-shadow:0 0 40px #38bdf8;
+}
+#about{
+    padding:80px 0;
+}
+
+#about .card{
+    border-radius:18px;
+    transition:.3s;
+}
+
+#about .card:hover{
+    transform:translateY(-8px);
+}
+
+#about h2,
+#about h3,
+#about h5{
+    color:#0f172a;
+}
+
+#about p{
+    line-height:30px;
+}
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+padding-top:60px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero-img img{
+width:260px;
+margin-top:40px;
+}
+
+}
+.projects{
+    background:#f8f9fa;
+    padding:80px 0;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    height:100%;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-card h4{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.project-card p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.project-card .badge{
+    margin-right:5px;
+    margin-bottom:10px;
+}
+
+.project-card .btn{
+    border-radius:30px;
+}
+
+@media(max-width:768px){
+
+.project-card img{
+    height:200px;
+    object-fit: cover;
+}
+
+}
+
+/* Contact Page Only */
+
+.contact-page{
+    background:#f8f9fc;
+}
+
+.contact-title{
+    font-size:45px;
+    font-weight:700;
+    color:#0d6efd;
+}
+
+.contact-subtitle{
+    max-width:700px;
+    margin:auto;
+    color:#6c757d;
+}
+
+.contact-card{
+    background:linear-gradient(135deg,#0d6efd,#3d7bfd);
+    color:#fff;
+    padding:40px;
+    border-radius:20px;
+}
+
+.contact-card h3{
+    font-weight:700;
+}
+
+.contact-item{
+    display:flex;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.contact-icon{
+    width:55px;
+    height:55px;
+    background:#fff;
+    color:#0d6efd;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    margin-right:18px;
+}
+
+.contact-item h6{
+    margin-bottom:4px;
+    font-weight:600;
+}
+
+.contact-item p{
+    margin:0;
+    color:#e9ecef;
+}
+
+.contact-social a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background:#fff;
+    color:#0d6efd;
+    text-decoration:none;
+    margin-right:10px;
+    transition:.3s;
+}
+
+.contact-social a:hover{
+    background:#212529;
+    color:#fff;
+    transform:translateY(-4px);
+}
+
+.contact-form{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.contact-form .form-control{
+    height:50px;
+    border-radius:10px;
+}
+
+.contact-form textarea.form-control{
+    height:auto;
+    resize:none;
+}
+
+.contact-btn{
+    background:#0d6efd;
+    color:#fff;
+    padding:12px 35px;
+    border:none;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.contact-btn:hover{
+    background:#084298;
+    color:#fff;
+}
+
+@media (max-width:768px){
+
+.contact-title{
+    font-size:35px;
+}
+
+.contact-card{
+    margin-bottom:25px;
+    padding:30px;
+}
+
+.contact-form{
+    padding:25px;
+}
+
+.contact-btn{
+    width:100%;
+}
+
+}
+/*mobile responsibe code start*/
+/* ===========================
+   Responsive CSS
+=========================== */
+
+/* Large Tablets */
+@media (max-width:992px){
+
+.navbar-brand{
+    font-size:26px;
+}
+
+.navbar-nav{
+    text-align:center;
+    padding-top:15px;
+}
+
+.nav-link{
+    margin-left:0;
+    padding:12px 0;
+}
+
+.hero{
+    min-height:auto;
+    padding:70px 0;
+    text-align:center;
+}
+
+.hero .row{
+    flex-direction:column-reverse;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero h3{
+    font-size:26px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.hero-img{
+    margin-bottom:35px;
+}
+
+.hero-img img{
+    width:320px;
+    max-width:100%;
+}
+
+.social{
+    justify-content:center;
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.btn-custom{
+    display:inline-block;
+    margin-top:10px;
+}
+
+#about .card-body{
+    padding:30px !important;
+}
+
+.contact-card{
+    margin-bottom:25px;
+}
+
+.contact-form{
+    padding:30px;
+}
+
+}
+
+/* Mobile Devices */
+
+@media (max-width:768px){
+
+.container{
+    padding-left:18px;
+    padding-right:18px;
+}
+
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+.navbar-nav{
+    background:#0f172a;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.nav-link{
+    padding:14px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav-link:last-child{
+    border-bottom:none;
+}
+
+.hero{
+    padding:50px 0;
+}
+
+.hero h4{
+    font-size:20px;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero h3{
+    font-size:22px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.hero-img img{
+    width:250px;
+}
+
+.social a{
+    width:42px;
+    height:42px;
+    font-size:18px;
+    margin:5px;
+}
+
+.btn-custom{
+    width:100%;
+    text-align:center;
+}
+
+#about{
+    padding:60px 0;
+}
+
+#about h2{
+    font-size:34px;
+}
+
+#about h3{
+    font-size:26px;
+}
+
+#about .card-body{
+    padding:25px !important;
+}
+
+#about p{
+    font-size:16px;
+    line-height:28px;
+}
+
+.projects{
+    padding:60px 0;
+}
+
+.project-card img{
+    height:200px;
+}
+
+.project-card .btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+.contact-title{
+    font-size:32px;
+}
+
+.contact-card{
+    padding:25px;
+}
+
+.contact-item{
+    align-items:flex-start;
+}
+
+.contact-icon{
+    width:48px;
+    height:48px;
+    font-size:18px;
+}
+
+.contact-form{
+    padding:20px;
+}
+
+.contact-form .row{
+    display:block;
+}
+
+.contact-form .col-md-6{
+    width:100%;
+}
+
+.contact-btn{
+    width:100%;
+}
+
+}
+
+/* Small Mobile */
+
+@media (max-width:576px){
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero h3{
+    font-size:20px;
+}
+
+.hero-img img{
+    width:210px;
+}
+
+.navbar-brand{
+    font-size:24px;
+}
+
+#about h2{
+    font-size:30px;
+}
+
+.project-card img{
+    height:180px;
+}
+
+.contact-title{
+    font-size:28px;
+}
+
+.contact-item h6{
+    font-size:16px;
+}
+
+.contact-item p{
+    font-size:14px;
+}
+
+.contact-form .form-control{
+    font-size:15px;
+}
+
+}
+
+/* Images Responsive */
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* Prevent Horizontal Scroll */
+
+html,
+body{
+    overflow-x:hidden;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<a href="#" class="navbar-brand">Portfolio</a>
+
+<button class="navbar-toggler bg-light"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h4>Hello, I'm</h4>
+
+<h1><span>Tasleem Khan</span></h1>
+
+<h3>ASP.NET Core Developer</h3>
+
+<p>
+
+I build modern, responsive and user-friendly web applications using
+ASP.NET Core MVC, SQL Server, Bootstrap, HTML, CSS and JavaScript.
+
+</p>
+
+<a href="resume.pdf" target="_blank" class="btn-custom">
+Download CV
+</a>
+
+<div class="social mt-4">
+
+<a href="https://github.com/dashboard">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/tasleem-khan-494b303a0?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6 text-center hero-img">
+
+<img src="tasleem.jpeg" alt="Profile">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= About Me Section ================= -->
+
+<section id="about" class="py-5 bg-light">
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-3">
+            <h2 class="fw-bold display-5">About Us</h2>
+            <p class="text-muted col-lg-8 mx-auto">
+                Get to know more about my educational background, technical skills,
+                career journey and future goals.
+            </p>
+        </div>
+
+        <!-- Introduction -->
+        <div class="card shadow border-0 mb-4">
+            <div class="card-body p-5">
+                <h3 class="fw-bold mb-3">Introduction</h3>
+
+                <p class="text-secondary fs-5">
+                    Hello! My name is <strong>Tasleem Khan</strong>. I am an
+                    enthusiastic and dedicated ASP.NET Core MVC Developer with a
+                    passion for building modern, responsive and user-friendly web
+                    applications. I enjoy learning new technologies and solving
+                    real-world problems through software development.
+                </p>
+
+                <p class="text-secondary">
+                    My goal is to become a professional Full Stack .NET Developer
+                    and continuously improve my skills by working on innovative
+                    projects and modern technologies.
+                </p>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="card shadow border-0 mb-4">
+            <div class="card-body p-5">
+
+                <h3 class="fw-bold mb-4">Education</h3>
+
+                <div class="border-start border-4 border-primary ps-4 mb-4">
+                    <h5 class="fw-bold">Class 10</h5>
+                    <p class="mb-1 text-muted">
+                I have Completed my Class 10th from Fatima Liyan Public School.
+                    </p>
+                    <small class="text-primary">Year : 2022</small>
+                </div>
+
+                <div class="border-start border-4 border-success ps-4 mb-4">
+                    <h5 class="fw-bold">Class 12</h5>
+                    <p class="mb-1 text-muted">
+                         I have Completed my Class 12th from Rohilas International Public School.
+                    </p>
+                    <small class="text-success">Year : 2024</small>
+                </div>
+
+                <div class="border-start border-4 border-danger ps-4">
+                    <h5 class="fw-bold">Graduation</h5>
+                    <p class="mb-1 text-muted">
+                        Bachelor Degree Pursing From MJPRU with a focus on programming,
+                        databases and web development technologies.
+                    </p>
+                    <small class="text-danger">
+                        Degree : Bachelor of Computer Applications (BCA)
+                    </small>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="card shadow border-0 mb-4">
+            <div class="card-body p-5">
+
+                <h3 class="fw-bold mb-4">Technical Skills</h3>
+
+                <div class="row">
+
+                    <div class="col-md-6">
+
+                        <ul class="list-group list-group-flush">
+                            <h4>Frontend</h4>
+                            <li class="list-group-item">✔ HTML5</li>
+                            <li class="list-group-item">✔ CSS3</li>
+                            <li class="list-group-item">✔ Bootstrap 5</li>
+                            <li class="list-group-item">✔ JavaScript</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <ul class="list-group list-group-flush">
+                            <h4>Backend</h4>
+                            <li class="list-group-item">✔ C#</li>
+                            <li class="list-group-item">✔ ASP.NET Core MVC</li>
+                            <li class="list-group-item">✔ Entity Framework Core</li>
+                            <li class="list-group-item">✔ SQL Server</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Career Objective -->
+
+        <div class="card shadow border-0">
+
+            <div class="card-body p-5">
+
+                <h3 class="fw-bold mb-3">Career Objective</h3>
+
+                <p class="text-secondary fs-5">
+
+                    I aspire to work in a professional software development
+                    environment where I can contribute to meaningful projects,
+                    continuously improve my technical expertise and create
+                    high-quality web applications that provide exceptional user
+                    experiences.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="projects py-5" id="projects">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary">My Projects</h2>
+            <p class="text-muted">Here are some of my recent projects.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <img src="img4.png" class="img-fluid" alt="">
+                    <div class="p-4">
+                        <h4>Portfolio Website</h4>
+                        <p>Responsive personal portfolio using HTML, CSS & Bootstrap.</p>
+
+                        <span class="badge bg-primary">HTML</span>
+                        <span class="badge bg-success">CSS</span>
+                        <span class="badge bg-dark">Bootstrap</span>
+
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <img src="img5.png" class="img-fluid" alt="">
+                    <div class="p-4">
+                        <h4>Coaching Website</h4>
+                        <p>ASP.NET Core MVC coaching management website.</p>
+
+                        <span class="badge bg-success">ASP.NET</span>
+                        <span class="badge bg-warning text-dark">C#</span>
+                        <span class="badge bg-info text-dark">SQL</span>
+
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                            <a href="https://github.com/dashboard" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <img src="img8.png" class="img-fluid" alt="">
+                    <div class="p-4">
+                        <h4>Student Portal</h4>
+                        <p>Student registration and dashboard system.</p>
+
+                        <span class="badge bg-danger">MVC</span>
+                        <span class="badge bg-primary">Bootstrap</span>
+                        <span class="badge bg-secondary">SQL Server</span>
+
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                            <a href="https://github.com/dashboard" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section class="contact-page py-5" id="contact">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h1 class="contact-title">Contact Me</h1>
+            <p class="contact-subtitle">
+                Let's discuss your project or any opportunity. Feel free to contact me anytime.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Left Side -->
+
+            <div class="col-lg-5">
+
+                <div class="contact-card h-100">
+
+                    <h3 class="mb-4">Get In Touch</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h6>Address</h6>
+                            <p>Bareilly, Uttar Pradesh, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 7617640364</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h6>Email</h6>
+                            <p>salaarkhan7017@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+
+                        <div>
+                            <h6>Website</h6>
+                            <p>www.portfolio.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social mt-4">
+
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                        <a href="https://www.linkedin.com/in/tasleem-khan-494b303a0?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fab fa-linkedin-in"></i></a>
+
+                        <a href="https://github.com/dashboard"><i class="fab fa-github"></i></a>
+
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="col-lg-7">
+
+                <div class="contact-form">
+
+                    <form>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Full Name">
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Contact Number">
+                            </div>
+
+                        </div>
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Your Email Address">
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Subject">
+                            </div>
+
+                        </div>
+
+
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Address">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="6" placeholder="Your Message"></textarea>
+                        </div>
+
+                        <button class="btn contact-btn">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+</button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
